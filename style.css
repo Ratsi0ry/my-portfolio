@@ -1,59 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
 body {
-    background-color: #1a1a1a;
-    color: #f5f5f5;
-    margin: 0;
-    min-height: 100vh;
-}
-
-#project {
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-}
-
-.navigation {
+    background: #f4f4f4;
+    height: 100vh;
     display: flex;
-    justify-content: space-between;
-    font-size: 20px;
-}
-
-nav ul {
-    display: flex;
-    justify-content: flex-end;
-    list-style-type: none;
-    margin: 0;
-    padding: 20px;
-}
-
-nav li {
-    margin-left: 20px;
-    margin-right: 20px;
-}
-
-nav a {
-    text-decoration: none;
-    font-family: sans-serif;
-}
-
-h1, #view, .btn{
-    display: grid;
     justify-content: center;
-    width: auto;
+    align-items: flex-start;
+    padding-top: 40px;
 }
 
-h1 {
+.navbar {
+    background: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.navlinks {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.navlinks li {
+    border-radius: 30px;
+}
+
+.navlinks a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #333;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: all 0.3 ease;
+}
+
+.navlinks a :hover {
+    background-color: #f1f1f1;
+}
+
+.navlinks .active a {
+    background: black;
     color: white;
 }
 
-div#img {
-    display: flex;
-    justify-content: center;
-    margin-bottom: 30px;
-}
-
-.btn {
-    padding: 20px;
-    background-color: blueviolet;
-    width: fit-content;
-    align-items: center;
-    margin: auto;
-    border-radius: 5px;
-}
